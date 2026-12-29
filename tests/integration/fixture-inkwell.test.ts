@@ -31,7 +31,7 @@ beforeAll(async () => {
 
 describe("discovery and detection", () => {
   it("detects Next.js with the App Router from package.json and file conventions", () => {
-    expect(result.framework).toMatchObject({ name: "nextjs", version: "15.1.4", router: { app: true, pages: false }, language: "typescript" });
+    expect(result.framework).toMatchObject({ name: "nextjs", version: "15.5.29", router: { app: true, pages: false }, language: "typescript" });
     expect(result.project.name).toBe("inkwell");
   });
 

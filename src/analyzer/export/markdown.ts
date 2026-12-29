@@ -7,7 +7,7 @@ import { flowPaths, traceFlow } from "../queries/flows.ts";
 import type { AnalysisResult, NodeKind } from "../types.ts";
 import { toMermaid } from "./mermaid.ts";
 
-const cell = (s: string | number | undefined) => String(s ?? "").replace(/\|/g, "\\|").replace(/\n/g, " ");
+const cell = (s: string | number | undefined) => String(s ?? "").replace(/[\\|]/g, "\\$&").replace(/\n/g, " ");
 const code = (s: string | undefined) => (s ? `\`${s.replace(/`/g, "'")}\`` : "");
 
 export const LIMITATIONS = [
